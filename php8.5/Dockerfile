@@ -31,6 +31,7 @@ RUN apk --no-cache add -U \
     php85-xml \
     php85-xmlreader \
     php85-simplexml \
+    php85-sodium \
     php85-xsl \
     php85-zip \
     php85-zlib \
